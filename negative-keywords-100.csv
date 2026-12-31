@@ -1,0 +1,101 @@
+Keyword,Match type,Group
+escort,Phrase,Adult and sensitive
+escorts,Phrase,Adult and sensitive
+naked,Phrase,Adult and sensitive
+nude,Phrase,Adult and sensitive
+nudes,Phrase,Adult and sensitive
+porn,Phrase,Adult and sensitive
+porno,Phrase,Adult and sensitive
+sex,Phrase,Adult and sensitive
+sexy,Phrase,Adult and sensitive
+xxx,Phrase,Adult and sensitive
+annual report,Phrase,Company research
+ceo,Phrase,Company research
+founder,Phrase,Company research
+investor relations,Phrase,Company research
+net worth,Phrase,Company research
+revenue,Phrase,Company research
+share price,Phrase,Company research
+stock price,Phrase,Company research
+ticker,Phrase,Company research
+diy,Phrase,DIY
+handmade,Phrase,DIY
+home made,Phrase,DIY
+homemade,Phrase,DIY
+how to build,Phrase,DIY
+how to fix,Phrase,DIY
+how to install,Phrase,DIY
+how to make,Phrase,DIY
+how to repair,Phrase,DIY
+assignment,Phrase,Education
+bachelor,Phrase,Education
+curriculum,Phrase,Education
+diploma,Phrase,Education
+homework,Phrase,Education
+phd,Phrase,Education
+syllabus,Phrase,Education
+tutorial,Phrase,Education
+tutorials,Phrase,Education
+account number,Phrase,Existing customers
+forgot password,Phrase,Existing customers
+log in,Phrase,Existing customers
+login,Phrase,Existing customers
+my account,Phrase,Existing customers
+password,Phrase,Existing customers
+sign in,Phrase,Existing customers
+sign up,Phrase,Existing customers
+signin,Phrase,Existing customers
+crack,Phrase,Free
+cracked,Phrase,Free
+freebie,Phrase,Free
+freeware,Phrase,Free
+keygen,Phrase,Free
+nulled,Phrase,Free
+pirated,Phrase,Free
+serial key,Phrase,Free
+torrent,Phrase,Free
+career,Phrase,Jobs
+careers,Phrase,Jobs
+hiring,Phrase,Jobs
+job,Phrase,Jobs
+jobs,Phrase,Jobs
+salaries,Phrase,Jobs
+salary,Phrase,Jobs
+vacancies,Phrase,Jobs
+vacancy,Phrase,Jobs
+class action,Phrase,Legal and reputation
+fraud,Phrase,Legal and reputation
+is it legit,Phrase,Legal and reputation
+lawsuit,Phrase,Legal and reputation
+legit,Phrase,Legal and reputation
+reviews complaints,Phrase,Legal and reputation
+ripoff,Phrase,Legal and reputation
+scam,Phrase,Legal and reputation
+sued,Phrase,Legal and reputation
+clip art,Phrase,Media
+clipart,Phrase,Media
+coloring page,Phrase,Media
+drawings,Phrase,Media
+logo png,Phrase,Media
+png,Phrase,Media
+svg,Phrase,Media
+wallpaper,Phrase,Media
+wallpapers,Phrase,Media
+what are,Phrase,Questions and definitions
+what does,Phrase,Questions and definitions
+what is,Phrase,Questions and definitions
+when was,Phrase,Questions and definitions
+where is,Phrase,Questions and definitions
+who invented,Phrase,Questions and definitions
+who is,Phrase,Questions and definitions
+why does,Phrase,Questions and definitions
+why is,Phrase,Questions and definitions
+craigslist,Phrase,Second hand
+ebay,Phrase,Second hand
+facebook marketplace,Phrase,Second hand
+pre owned,Phrase,Second hand
+preowned,Phrase,Second hand
+reconditioned,Phrase,Second hand
+refurbished,Phrase,Second hand
+second hand,Phrase,Second hand
+secondhand,Phrase,Second hand
